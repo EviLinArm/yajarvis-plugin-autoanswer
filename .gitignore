@@ -1,0 +1,13 @@
+/target/
+/build/
+/dist/
+__pycache__/
+*.pyc
+*.zip
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+.env
+.env.*

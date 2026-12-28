@@ -1,0 +1,13 @@
+{
+  "start": "22:00",
+  "end": "08:00",
+  "timezone": "Asia/Vladivostok",
+  "quiet": {
+    "21:59": false,
+    "22:00": true,
+    "23:59": true,
+    "00:00": true,
+    "07:59": true,
+    "08:00": false
+  }
+}

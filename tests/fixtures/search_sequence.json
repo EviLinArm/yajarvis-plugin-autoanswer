@@ -1,0 +1,73 @@
+[
+  {
+    "step": "baseline",
+    "urls": [
+      "https://example.org/a",
+      "https://example.org/b"
+    ],
+    "new": 0,
+    "total": 0
+  },
+  {
+    "step": "reorder",
+    "urls": [
+      "https://example.org/b",
+      "https://example.org/a?utm_source=x#top"
+    ],
+    "new": 0,
+    "total": 0
+  },
+  {
+    "step": "offline",
+    "error": "timeout",
+    "new": 0,
+    "total": 0
+  },
+  {
+    "step": "empty",
+    "urls": [],
+    "new": 0,
+    "total": 0
+  },
+  {
+    "step": "added",
+    "urls": [
+      "https://example.org/c",
+      "https://example.org/c",
+      "https://example.org/a"
+    ],
+    "new": 1,
+    "total": 1
+  },
+  {
+    "step": "read_repeat_erase",
+    "action": "read_repeat_erase",
+    "new": 0,
+    "total": 0
+  },
+  {
+    "step": "restart",
+    "action": "restart",
+    "new": 0,
+    "total": 0
+  },
+  {
+    "step": "no_resurrection",
+    "urls": [
+      "https://example.org/c",
+      "https://example.org/b"
+    ],
+    "new": 0,
+    "total": 0
+  },
+  {
+    "step": "two_new",
+    "urls": [
+      "https://example.org/d",
+      "https://example.org/e",
+      "https://example.org/c"
+    ],
+    "new": 2,
+    "total": 2
+  }
+]

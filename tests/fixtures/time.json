@@ -1,0 +1,19 @@
+[
+  {
+    "schedule": "daily 09:00 Asia/Vladivostok",
+    "now": "2026-12-27T22:59:00Z",
+    "next": "2026-12-27T23:00:00Z"
+  },
+  {
+    "schedule": "weekly Monday 09:00 Asia/Vladivostok",
+    "now": "2026-12-27T23:01:00Z",
+    "next": "2027-01-03T23:00:00Z"
+  },
+  {
+    "schedule": "interval 180 minutes",
+    "due": "2026-12-27T00:00:00Z",
+    "now": "2026-12-27T10:02:00Z",
+    "catch_up": 1,
+    "next": "2026-12-27T12:00:00Z"
+  }
+]

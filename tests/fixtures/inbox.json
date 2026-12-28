@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "rows": [
+    {
+      "id": 101,
+      "at": 100,
+      "heard": false,
+      "title": "Проверка А"
+    },
+    {
+      "id": 102,
+      "at": 100,
+      "heard": false,
+      "title": "Проверка Б"
+    },
+    {
+      "id": 103,
+      "at": 101,
+      "heard": true,
+      "title": "Архив"
+    }
+  ],
+  "sequence": [
+    "count:2/3",
+    "read_new:101",
+    "repeat:101",
+    "count:1/3",
+    "erase:101",
+    "erase:101:no-op",
+    "next:102",
+    "count:0/2",
+    "next:103",
+    "previous:102"
+  ]
+}
